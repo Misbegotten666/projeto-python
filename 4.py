@@ -1,0 +1,7 @@
+a=input('digite algo: ')
+print('é númerico? ',a.isnumeric())
+print('é alfabético? ',a.isalpha())
+print('é alfanúmerico? ',a.isalnum())
+print('está todo em maiúsculas? ',a.isupper())
+print('está todo em minúsculas? ',a.islower())
+print('está capitalizado? ',a.istitle())

@@ -1,0 +1,7 @@
+nome=str(input('Digite seu nome completo:\n').strip())
+print(f'MAIUSCULAS: {nome.upper()}')
+print(F'minusculas: {nome.lower()}')
+print(f'seu nome posui, {len(nome)-nome.count(' ')} letras.')
+#print(f'Seu primeiro nome possui, {nome.find(' ')} letras.')
+separa=nome.split()
+print(f'Seu primeiro nome é {separa[0]} e ele possui {len(separa[0])} letras.')
